@@ -1,8 +1,8 @@
-<a href="https://chat.vercel.ai/">
+<a href="https://chat.vercel.ai/"><!-- 更新以触发 Vercel 重新部署 -->
   <img alt="Next.js 14 and App Router-ready AI chatbot." src="app/(chat)/opengraph-image.png">
   <h1 align="center">Chat SDK</h1>
 </a>
-<!-- 更新以触发 Vercel 重新部署 -->
+
 <p align="center">
     Chat SDK is a free, open-source template built with Next.js and the AI SDK that helps you quickly build powerful chatbot applications.
 </p>
